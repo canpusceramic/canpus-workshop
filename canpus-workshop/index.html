@@ -610,8 +610,8 @@
               </svg>
             </div>
             <div>
-              <div class="text-sm font-bold text-brand-dark">Mã QR Dán Kệ / Print QR Code</div>
-              <div class="text-xs text-clay-500">Tạo, tải ảnh PNG hoặc in thẻ QR cho khách quét</div>
+              <div class="text-sm font-bold text-brand-dark">Quét Mã QR/ Scan QR Code</div>
+              <div class="text-xs text-clay-500">Quét QR code để có thông tin về workshop</div>
             </div>
           </div>
           <svg id="qr-chevron" class="w-5 h-5 text-brand transform rotate-180 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -632,20 +632,14 @@
                 class="flex-1 min-w-0 px-3.5 py-2.5 rounded-xl bg-clay-50 border border-clay-300 text-xs sm:text-sm text-brand-dark focus:outline-none focus:border-brand" />
               <button type="button" onclick="generateQRCode()"
                 class="px-4 py-2.5 rounded-xl bg-brand text-white text-xs font-bold hover:bg-brand-dark active:scale-95 transition-all shrink-0">
-                Cập nhật QR
+                Quét QR
               </button>
             </div>
-            <p class="text-[11px] text-clay-500 leading-relaxed">
-              * Mẹo: Khi bạn đưa file HTML này lên mạng (ví dụ: GitHub Pages, Netlify, Vercel hoặc Host), hãy dán đường link công khai vào ô trên và nhấn <strong>Cập nhật QR</strong> trước khi tải/in.
-            </p>
           </div>
 
           <!-- BẢN XEM TRƯỚC THẺ QR ĐỂ IN DÁN KỆ -->
           <div class="bg-clay-100/70 p-4 rounded-2xl border border-dashed border-clay-300">
-            <div class="text-center text-[11px] font-semibold text-clay-500 uppercase tracking-wider mb-3">
-              Bản xem trước thẻ dán kệ / Shelf Card Preview
-            </div>
-
+           
             <div id="printable-qr-card" class="max-w-[300px] mx-auto bg-white rounded-3xl p-5 border-2 border-brand text-center shadow-sm space-y-3">
               <!-- Logo quán trên thẻ QR -->
               <div class="space-y-1">
